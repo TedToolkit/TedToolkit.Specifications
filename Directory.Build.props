@@ -11,6 +11,6 @@
     <RepositoryUrl>https://github.com/TedToolkit/TedToolkit.Specifications</RepositoryUrl>
     <PackageProjectUrl>https://github.com/TedToolkit/TedToolkit.Specifications</PackageProjectUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageLicenseExpression>LGPL-3.0-only</PackageLicenseExpression>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
 </Project>

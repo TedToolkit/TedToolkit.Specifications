@@ -114,5 +114,5 @@ The two public API metadata tests run only in the managed pass because they insp
 
 ## License
 
-LGPL-3.0-only. See [COPYING.LESSER](COPYING.LESSER) and [COPYING](COPYING).
+MIT. See [LICENSE](LICENSE) and [LICENSE](LICENSE).
 
