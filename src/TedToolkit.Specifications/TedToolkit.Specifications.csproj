@@ -4,6 +4,7 @@
     <TargetFrameworks>net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
     <IsAotCompatible>true</IsAotCompatible>
     <Description>Composable business specifications with generated typed member selections and compile-time diagnostics.</Description>
+    <PackageTags>specifications;ddd;predicates;query;source-generator;roslyn</PackageTags>
   </PropertyGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="TedToolkit.Specifications.Sql" />
