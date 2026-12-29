@@ -3,7 +3,8 @@
   <PropertyGroup>
     <TargetFrameworks>net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
     <IsAotCompatible>true</IsAotCompatible>
-    <Description>SQLite SQL translation of TedToolkit selections and specifications.</Description>
+    <Description>Parameterized SQLite SQL translation for TedToolkit.Specifications selections and predicates.</Description>
+    <PackageTags>specifications;sql;sqlite;query;tedtoolkit</PackageTags>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../TedToolkit.Specifications.Sql/TedToolkit.Specifications.Sql.csproj" />
