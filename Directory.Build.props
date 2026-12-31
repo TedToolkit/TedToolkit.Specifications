@@ -1,5 +1,5 @@
 <Project>
-  <Import Project="$(MSBuildThisFileDirectory)externals/TedToolkit/props/CodeAnalysis.props" />
+  <Import Project="CodeAnalysis.props" Sdk="TedToolkit.Build.Sdk" />
   <ItemGroup>
     <PackageReference Include="SonarAnalyzer.CSharp" PrivateAssets="all" />
   </ItemGroup>
@@ -11,6 +11,6 @@
     <RepositoryUrl>https://github.com/TedToolkit/TedToolkit.Specifications</RepositoryUrl>
     <PackageProjectUrl>https://github.com/TedToolkit/TedToolkit.Specifications</PackageProjectUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageLicenseExpression>LGPL-3.0-only</PackageLicenseExpression>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
 </Project>
